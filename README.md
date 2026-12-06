@@ -40,7 +40,7 @@ specifically do not want to link against `MulleFoundation`.**
 
 ### Add as an individual component
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleObjCUnicodeFoundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleObjCUnicodeFoundation to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/MulleObjCUnicodeFoundation
@@ -59,7 +59,7 @@ Add `-isystem src/MulleFoundation` to your `CFLAGS` and compile all the sources 
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleObjCUnicodeFoundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleObjCUnicodeFoundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
