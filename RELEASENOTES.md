@@ -2,16 +2,7 @@
 
 
 
-
-
-
-
-
-
-
-* dependency renamed from mulle-objc-list to mulle-objc-tools
-* version check now accepts MulleObjCStandardFoundation 0.25.x
-* tests use +instance instead of alloc/init/autorelease
+* Point the mulle-sde references in README.md to https://mulle-sde.github.io/ instead of the old GitHub repository links
 
 ### 0.21.2
 
