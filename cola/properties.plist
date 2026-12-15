@@ -10,7 +10,6 @@
       repo="MulleObjCUnicodeFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCUnicodeFoundation";
       license="BSD-3-Clause";
-      version="0.21.4"
    };
    dependencies =
    (
